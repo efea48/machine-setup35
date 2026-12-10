@@ -1,0 +1,6 @@
+[user]
+	name = Efe Abbas
+	email = efea48@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
